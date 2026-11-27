@@ -3,6 +3,7 @@
 ![Main Image](https://github.com/user-attachments/assets/0949007e-af84-4646-9141-232fef965f8d)
 
 ## 🔔 Update
+- [2026-08] Our UniPert-G2CP study was published in [Cell](https://doi.org/10.1016/j.cell.2026.06.005). Code and analysis pipelines for reproducing the experiments and figures are available in the [UniPert-G2CP reproduction repository](https://github.com/lynn-1998/UniPert-G2CP_reproduce).
 - [2026-05] Improved UniPert's compatibility with modern Python ecosystems. Added external MMseqs2 CLI integration to improve stability and portability of sequence similarity computation.
 - [2025-01] Released the first version of pre-trained UniPert model (see [Li et al. 2025](https://www.biorxiv.org/content/10.1101/2025.02.02.635055)). Added tutorials for encoding genetic perturbagens, chemical perturbagens, and perturbation AnnData objects.
 
@@ -69,13 +70,15 @@ pip install -e .
 If you find the models useful in your research, please cite:
 
 ```bibtex
-@article {Li2025.02.02.635055,
-  author = {Li, Yiming and Zeng, Min and Zhu, Jun and Liu, Linjing and Wang, Fang and Huang, Longkai and Yang, Fan and Li, Min and Yao, Jianhua},
-  title = {Genetic-to-Chemical Perturbation Transfer Learning Through Unified Multimodal Molecular Representations},
-  elocation-id = {2025.02.02.635055},
-  year = {2025},
-  doi = {10.1101/2025.02.02.635055},
-  publisher = {Cold Spring Harbor Laboratory}
+@article{Li2026UniPertG2CP,
+  author  = {Li, Yiming and Zeng, Min and Zhu, Jun and Liu, Linjing and Wang, Fang and Huang, Longkai and Yang, Fan and Li, Min and Yao, Jianhua},
+  title   = {UniPert-G2CP bridges genetic and chemical screens from molecular representation to phenotype modeling},
+  journal = {Cell},
+  year    = {2026},
+  volume  = {189},
+  number  = {16},
+  pages   = {4946--4963.e8},
+  doi     = {10.1016/j.cell.2026.06.005}
 }
 ```
 
